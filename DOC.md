@@ -94,4 +94,4 @@ The conference features two major competitions:
 1. Applicant Profile (personal info, education, ID upload)
 2. Innovation & Pitch (project details, SDGs, problem/solution)
 3. Funding & Media (support needs, document uploads, video pitch)
-4. Commitment (availability, declaration, digital signature)
+4. Commitment (availability, declaration, digital signature).
